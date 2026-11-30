@@ -1,20 +1,24 @@
-# Shridhar Kumbhar — SOC Analyst Portfolio
+# Shridhar Kumbhar — Portfolio
 
-A responsive, dark-themed SOC Analyst portfolio built with HTML, CSS, and vanilla JavaScript.
+A responsive personal portfolio built with HTML, CSS, and JavaScript.
 
 ## Run locally
 1. Extract the ZIP file.
-2. Open the `shridhar-soc-portfolio` folder in VS Code.
-3. Open `index.html` in a browser, or use the VS Code Live Server extension.
+2. Open `index.html` in a browser.
 
-## Customize
-- Update contact details and profile text in `index.html`.
-- Add verified LinkedIn/GitHub URLs when ready.
-- Add project repository links when the repositories are published.
-- Replace `assets/Shridhar_Kumbhar_SOC_Analyst.pdf` with an updated resume using the same filename.
+## Personalize before publishing
+- Replace the placeholder GitHub links on each project card with the actual repository URLs.
+- Update the LinkedIn link with your profile URL.
+- Add a resume PDF link if you want a downloadable resume.
+- Review the skills, training, internship, and project descriptions. Keep only details you can confidently explain.
+- Add project screenshots in an `assets` folder if available.
 
-## Files
-- `index.html` — page structure and content
-- `style.css` — responsive styling
-- `script.js` — mobile navigation and copy-email interaction
-- `assets/` — resume PDF
+## Publish free with GitHub Pages
+1. Create a public GitHub repository, for example `shridhar-portfolio`.
+2. Upload `index.html`, `style.css`, `script.js`, and this README.
+3. In the repository, open **Settings → Pages**.
+4. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
+5. Wait for the published URL shown in the Pages section.
+
+Your public portfolio URL will look similar to:
+`https://YOUR-GITHUB-USERNAME.github.io/shridhar-portfolio/`
